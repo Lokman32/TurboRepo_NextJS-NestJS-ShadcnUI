@@ -1,0 +1,13 @@
+{
+  "name": "@workspace/utils",
+  "version": "1.0.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "dev": "tsc -b -v --watch",
+    "build": "tsc -b -v"
+  },
+  "devDependencies": {
+    "tsup": "^6.7.0"
+  }
+}
